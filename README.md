@@ -13,7 +13,7 @@ Welcome to my GitHub profile! I'm a **computer science student** passionate abou
 
 ## 📌 Featured Projects
 - 🔗 **[Mehmetates.fr](https://github.com/M3-4T35/MehmetWebsite)** — My personal portfolio & digital resume, built with PHP/Symfony, PostgreSQL, and a bilingual (FR/EN) admin back-office. Live at [mehmetates.fr](https://mehmetates.fr).
-- 🔗 **[ru_project](https://github.com/PlsJustDoIt/ru_project)** — Full-stack app (Node/TypeScript backend, Flutter frontend, MongoDB) with authentication, an admin interface, and real-time features for bug reporting and app administration.
+- 🔗 **[ru_project](https://github.com/M3-4T35/ru_project)** — Full-stack app (Node/TypeScript backend, Flutter frontend, MongoDB) with authentication, an admin interface, and real-time features for bug reporting and app administration.
 
 ## 🖥️ Self-Hosting / Homelab
 Running a personal Ubuntu Server on repurposed hardware:
